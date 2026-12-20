@@ -127,7 +127,7 @@
   /* ── 5. INSTAGRAM DM HELPER ───────────────────────────── */
   function openInstagramDM(productName) {
     const msg = encodeURIComponent(
-      `Olá, Kelo3D! Vi o produto "${productName}" no site e gostaria de comprar. Ainda está disponível? 😊`
+      `Olá, Kelo3D! Vi o produto "${productName}" no site e gostaria de comprar. Ainda está disponível?`
     );
     // ig.me/m/{handle} abre o DM diretamente no app ou no instagram.com
     window.open(`https://ig.me/m/${KELO_IG}?text=${msg}`, '_blank', 'noopener,noreferrer');
