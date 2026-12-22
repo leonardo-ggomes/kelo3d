@@ -5,19 +5,22 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description"
-    content="Kelo3D — Produtos exclusivos impressos em 3D. Miniatura de Jesus Cristo e Caixinha de Presente personalizadas, feitas com PLA premium. Compre pelo Instagram." />
-  <meta name="keywords" content="impressão 3D, miniatura jesus cristo, caixinha presente 3D, produtos 3D, kelo3d" />
+    content="Kelo3D — Produtos exclusivos impressos em 3D com PLA e PETG de alta qualidade. Compre na Shopee, Mercado Livre ou pelo Instagram." />
+  <meta name="keywords"
+    content="Kelo3D, impressão 3D, produtos 3D, PawLock, Shopee Kelo3D, Mercado Livre Kelo3D, PLA, PETG" />
   <meta property="og:title" content="Kelo3D — Impressão 3D" />
   <meta property="og:description"
-    content="Produtos exclusivos criados com impressora 3D. Miniatura de Jesus Cristo e Caixinha de Presente. Peça pelo Instagram." />
-  <meta property="og:image" content="assets/images/product_jesus.jpg" />
-  <title>Kelo3D — Impressão 3D</title>
+    content="Explore a coleção Kelo3D impressa em 3D, acompanhe o lançamento do PawLock em Pré-Order e compre na Shopee, Mercado Livre ou Instagram." />
+  <meta property="og:image" content="assets/images/optimized/copo-rosa/copo-rosa-04-960.jpg" />
+  <title>Kelo3D — Produtos em Impressão 3D</title>
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
     href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=DM+Sans:wght@300;400;500;600&display=swap"
     rel="stylesheet" />
   <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="assets/css/produtos.css" />
 </head>
 
 <body>
@@ -25,29 +28,107 @@
   <!-- NAVIGATION -->
   <header class="nav-header" id="nav-header" role="banner">
     <nav class="nav-container" aria-label="Navegação principal">
-      <a href="#" class="nav-logo" aria-label="Kelo3D — Início">
+      <a href="#produtos" class="nav-logo" aria-label="Kelo3D — Início">
         <span class="logo-mark">
-          <img src="assets/images/logo.png" alt="" srcset="">
+          <img src="assets/images/logo.png" alt="Logo Kelo3D" />
         </span>
         <span class="logo-text">Kelo<strong>3D</strong></span>
       </a>
+
       <ul class="nav-links" id="nav-links" role="list">
-        <li><a href="#sobre" class="nav-link">Sobre</a></li>
-        <li><a href="produtos.html" class="nav-link">Vitrine</a></li>
-        <li><a href="produtos.html#pre-order" class="nav-link">Pré-Order</a></li>
+        <li><a href="#produtos" class="nav-link nav-link--active">Produtos</a></li>
+        <li><a href="#pre-order" class="nav-link">Pré-Order</a></li>
+        <li><a href="#shopee" class="nav-link">Onde comprar</a></li>
         <li><a href="#processo" class="nav-link">Como funciona</a></li>
-        <li><a href="#contato" class="nav-link">Contato</a></li>
+        <li><a href="#sobre" class="nav-link">Sobre</a></li>
       </ul>
-      <a href="https://www.instagram.com/kelo.3d" target="_blank" rel="noopener noreferrer" class="btn btn-nav"
-        id="nav-cta">
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
-          aria-hidden="true">
-          <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
-          <circle cx="12" cy="12" r="4" />
-          <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
-        </svg>
-        @kelo.3d
-      </a>
+
+      <div class="nav-actions">
+        <div class="stores-dropdown" id="stores-dropdown">
+          <button type="button" class="stores-trigger" id="stores-dropdown-btn" aria-expanded="false"
+            aria-haspopup="true" aria-controls="stores-dropdown-menu">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z" />
+              <line x1="3" y1="6" x2="21" y2="6" />
+              <path d="M16 10a4 4 0 0 1-8 0" />
+            </svg>
+            <span>Lojas</span>
+            <svg class="stores-chevron" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9" />
+            </svg>
+          </button>
+
+          <div class="stores-menu" id="stores-dropdown-menu" role="menu" aria-labelledby="stores-dropdown-btn" hidden>
+            <a href="https://shopee.com.br/shop/652432318" target="_blank" rel="noopener noreferrer"
+              class="stores-menu-item stores-menu-item--shopee js-shopee-link" role="menuitem">
+              <span class="stores-menu-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                  <path fill="#EE4D2D"
+                    d="M19.5 7h-2.6A4.9 4.9 0 0 0 12 2.5 4.9 4.9 0 0 0 7.1 7H4.5a1 1 0 0 0-1 .92l-1 12.5A2.5 2.5 0 0 0 5 23h14a2.5 2.5 0 0 0 2.5-2.58l-1-12.5a1 1 0 0 0-1-.92ZM12 4.3A3.1 3.1 0 0 1 15.1 7H8.9A3.1 3.1 0 0 1 12 4.3Zm.18 14.95c-1.82 0-3.16-.73-3.78-1.45a.7.7 0 0 1 .06-.99.72.72 0 0 1 .99.06c.45.5 1.43 1.03 2.74 1.03 1.45 0 2.25-.66 2.25-1.56 0-.84-.62-1.26-2.28-1.66-2.06-.5-3.4-1.2-3.4-2.85 0-1.6 1.33-2.75 3.31-2.75 1.48 0 2.58.47 3.24 1.07a.7.7 0 0 1 .05.99.71.71 0 0 1-1 .04c-.47-.42-1.25-.75-2.29-.75-1.19 0-1.91.57-1.91 1.35 0 .78.64 1.15 2.24 1.54 2.13.52 3.44 1.24 3.44 2.98 0 1.72-1.43 2.95-3.66 2.95Z" />
+                </svg>
+              </span>
+              <span class="stores-menu-text">
+                <strong>Shopee</strong>
+                <small>Loja oficial</small>
+              </span>
+              <svg class="stores-menu-arrow" width="13" height="13" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                aria-hidden="true">
+                <line x1="7" y1="17" x2="17" y2="7" />
+                <polyline points="7 7 17 7 17 17" />
+              </svg>
+            </a>
+
+            <a href="https://www.mercadolivre.com.br/" target="_blank" rel="noopener noreferrer"
+              class="stores-menu-item stores-menu-item--ml js-ml-link" role="menuitem">
+              <span class="stores-menu-icon" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#2D3277" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <ellipse cx="12" cy="12" rx="10" ry="7.2" fill="#FFE600" stroke="#2D3277" stroke-width="1.5" />
+                  <path d="M5.5 12.2l3.1-2.5a2 2 0 0 1 2.5 0l.9.75.9-.75a2 2 0 0 1 2.5 0l3.1 2.5" />
+                  <path d="M8.5 12.8l2.2 1.8a1.4 1.4 0 0 0 1.8 0l3-2.4" />
+                </svg>
+              </span>
+              <span class="stores-menu-text">
+                <strong>Mercado Livre</strong>
+                <small>Anúncios oficiais</small>
+              </span>
+              <svg class="stores-menu-arrow" width="13" height="13" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                aria-hidden="true">
+                <line x1="7" y1="17" x2="17" y2="7" />
+                <polyline points="7 7 17 7 17 17" />
+              </svg>
+            </a>
+
+            <div class="stores-menu-divider" role="separator"></div>
+
+            <a href="https://www.instagram.com/kelo.3d" target="_blank" rel="noopener noreferrer"
+              class="stores-menu-item" role="menuitem" id="nav-cta">
+              <span class="stores-menu-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                  <circle cx="12" cy="12" r="4" />
+                  <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+                </svg>
+              </span>
+              <span class="stores-menu-text">
+                <strong>Instagram</strong>
+                <small>@kelo.3d · Direct</small>
+              </span>
+              <svg class="stores-menu-arrow" width="13" height="13" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                aria-hidden="true">
+                <line x1="7" y1="17" x2="17" y2="7" />
+                <polyline points="7 7 17 7 17 17" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
       <button class="nav-burger" id="nav-burger" aria-label="Abrir menu" aria-expanded="false"
         aria-controls="nav-links">
         <span></span><span></span><span></span>
@@ -57,209 +138,161 @@
 
   <main>
 
-    <!-- HERO -->
-    <section class="hero" id="home" aria-label="Seção principal">
-      <div class="hero-bg-grid" aria-hidden="true"></div>
-      <div class="hero-blob hero-blob--1" aria-hidden="true"></div>
-      <div class="hero-blob hero-blob--2" aria-hidden="true"></div>
+    <!-- PRODUTOS (ABERTURA DIRETA NOS FILTROS E GRADE) -->
+    <section class="store-catalog store-catalog--top" id="produtos" aria-labelledby="produtos-title">
+      <div class="container">
+        <h1 class="sr-only" id="produtos-title">Produtos Kelo3D</h1>
 
-      <div class="hero-content">
-        <span class="hero-badge">
-          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-          Impressão 3D Premium
-        </span>
-        <h1 class="hero-title">
-          Peças únicas,<br />
-          <em>feitas</em><br />
-          com carinho
-        </h1>
-        <p class="hero-subtitle">
-          Produtos exclusivos impressos em 3D com PLA de alta qualidade. Do design à entrega — direto para a sua casa.
-        </p>
-        <div class="hero-actions">
-          <a href="produtos.html" class="btn btn-primary" id="hero-cta-catalog">Explorar Vitrine</a>
-          <a href="https://shopee.com.br/shop/652432318" target="_blank" rel="noopener noreferrer" class="btn btn-shopee-outline"
-            id="hero-cta-shopee">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-              <path class="shopee-icon-fill"
-                d="M19.5 7h-2.6A4.9 4.9 0 0 0 12 2.5 4.9 4.9 0 0 0 7.1 7H4.5a1 1 0 0 0-1 .92l-1 12.5A2.5 2.5 0 0 0 5 23h14a2.5 2.5 0 0 0 2.5-2.58l-1-12.5a1 1 0 0 0-1-.92ZM12 4.3A3.1 3.1 0 0 1 15.1 7H8.9A3.1 3.1 0 0 1 12 4.3Zm.18 14.95c-1.82 0-3.16-.73-3.78-1.45a.7.7 0 0 1 .06-.99.72.72 0 0 1 .99.06c.45.5 1.43 1.03 2.74 1.03 1.45 0 2.25-.66 2.25-1.56 0-.84-.62-1.26-2.28-1.66-2.06-.5-3.4-1.2-3.4-2.85 0-1.6 1.33-2.75 3.31-2.75 1.48 0 2.58.47 3.24 1.07a.7.7 0 0 1 .05.99.71.71 0 0 1-1 .04c-.47-.42-1.25-.75-2.29-.75-1.19 0-1.91.57-1.91 1.35 0 .78.64 1.15 2.24 1.54 2.13.52 3.44 1.24 3.44 2.98 0 1.72-1.43 2.95-3.66 2.95Z" />
-            </svg>
-            Loja na Shopee
-          </a>
-        </div>
-        <div class="hero-stats">
-          <div class="stat">
-            <strong class="stat-number" data-target="120">0</strong>
-            <span class="stat-label">Peças entregues</span>
-          </div>
-          <div class="stat-divider" aria-hidden="true"></div>
-          <div class="stat">
-            <div class="stat-value">
-              <strong class="stat-number" data-target="100">0</strong><strong>%</strong>
+        <!-- Barra de Filtros e Ordenação -->
+        <div class="catalog-toolbar" role="region" aria-label="Filtros e ordenação de produtos">
+          <div class="toolbar-top">
+            <div class="search-box">
+              <span class="search-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="11" cy="11" r="8" />
+                  <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                </svg>
+              </span>
+              <input type="search" id="product-search" class="search-input"
+                placeholder="Buscar produto, categoria ou material..." aria-label="Buscar produtos" />
+              <button type="button" id="search-clear" class="search-clear" aria-label="Limpar busca" hidden>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="18" y1="6" x2="6" y2="18" />
+                  <line x1="6" y1="6" x2="18" y2="18" />
+                </svg>
+              </button>
             </div>
-            <span class="stat-label">Satisfação</span>
+
+            <div class="toolbar-controls">
+              <span class="results-count" id="results-count" aria-live="polite">
+                Mostrando <strong>0</strong> produtos
+              </span>
+              <span class="toolbar-sep" aria-hidden="true"></span>
+
+              <div class="sort-wrap sort-dropdown" id="sort-dropdown">
+                <span class="sort-label-prefix" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="3" y1="6" x2="21" y2="6" />
+                    <line x1="7" y1="12" x2="21" y2="12" />
+                    <line x1="11" y1="18" x2="21" y2="18" />
+                  </svg>
+                  Ordenar:
+                </span>
+                <button type="button" class="sort-trigger" id="sort-dropdown-btn" aria-haspopup="listbox"
+                  aria-expanded="false" aria-controls="sort-dropdown-menu" aria-label="Ordenar produtos">
+                  <span id="sort-current-label">Destaques</span>
+                  <svg class="sort-chevron" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="6 9 12 15 18 9" />
+                  </svg>
+                </button>
+                <ul class="sort-menu" id="sort-dropdown-menu" role="listbox" aria-label="Opções de ordenação" hidden>
+                  <li>
+                    <button type="button" class="sort-option active" role="option" aria-selected="true"
+                      data-value="featured">
+                      <span>Destaques</span>
+                      <svg class="sort-check" width="14" height="14" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"
+                        aria-hidden="true">
+                        <polyline points="20 6 9 17 4 12" />
+                      </svg>
+                    </button>
+                  </li>
+                  <li>
+                    <button type="button" class="sort-option" role="option" aria-selected="false" data-value="newest">
+                      <span>Lançamentos</span>
+                      <svg class="sort-check" width="14" height="14" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"
+                        aria-hidden="true">
+                        <polyline points="20 6 9 17 4 12" />
+                      </svg>
+                    </button>
+                  </li>
+                  <li>
+                    <button type="button" class="sort-option" role="option" aria-selected="false"
+                      data-value="price-asc">
+                      <span>Menor preço</span>
+                      <svg class="sort-check" width="14" height="14" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"
+                        aria-hidden="true">
+                        <polyline points="20 6 9 17 4 12" />
+                      </svg>
+                    </button>
+                  </li>
+                  <li>
+                    <button type="button" class="sort-option" role="option" aria-selected="false"
+                      data-value="price-desc">
+                      <span>Maior preço</span>
+                      <svg class="sort-check" width="14" height="14" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"
+                        aria-hidden="true">
+                        <polyline points="20 6 9 17 4 12" />
+                      </svg>
+                    </button>
+                  </li>
+                  <li>
+                    <button type="button" class="sort-option" role="option" aria-selected="false" data-value="name-asc">
+                      <span>Nome (A–Z)</span>
+                      <svg class="sort-check" width="14" height="14" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"
+                        aria-hidden="true">
+                        <polyline points="20 6 9 17 4 12" />
+                      </svg>
+                    </button>
+                  </li>
+                </ul>
+              </div>
+            </div>
           </div>
-          <div class="stat-divider" aria-hidden="true"></div>
-          <div class="stat">
-            <span class="stat-icon" aria-hidden="true">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13" rx="1"/><path d="M16 8h4l3 5v3h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
-            </span>
-            <span class="stat-label">Envio rápido</span>
+
+          <div class="filter-segments" id="category-filters" role="navigation"
+            aria-label="Filtrar por coleção e categoria">
+            <!-- Renderizado via assets/js/produtos.js -->
           </div>
         </div>
-      </div>
 
-      <div class="hero-visual" aria-hidden="true">
-        <div class="hero-img-wrapper">
-          <img src="assets/images/product_jesus_sittino-bg.png" alt="Miniatura de Jesus Cristo impressa em 3D em PLA branco pla"
-            class="hero-img" width="540" height="540" loading="eager" />
-          <div class="hero-img-ring hero-img-ring--1"></div>
-          <div class="hero-img-ring hero-img-ring--2"></div>
-          <div class="hero-tag hero-tag--1">PLA Premium</div>
-          <div class="hero-tag hero-tag--2">Alta resolução</div>
+        <!-- Grid de Produtos -->
+        <div class="store-grid" id="store-grid" role="region" aria-label="Grade de produtos">
+          <!-- Renderizado via assets/js/produtos.js -->
         </div>
-      </div>
 
-      <div class="hero-scroll-hint" aria-hidden="true">
-        <span>scroll</span>
-        <div class="scroll-line"></div>
+        <!-- Estado vazio -->
+        <div class="empty-state" id="empty-state" hidden>
+          <div class="empty-state-icon" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8" />
+              <line x1="21" y1="21" x2="16.65" y2="16.65" />
+              <line x1="8" y1="11" x2="14" y2="11" />
+            </svg>
+          </div>
+          <h3>Nenhum produto encontrado</h3>
+          <p>Não encontramos peças com os filtros atuais. Limpe os filtros para ver toda a coleção Kelo3D.</p>
+          <button type="button" class="btn btn-primary" id="reset-filters-btn">
+            Ver todos os produtos
+          </button>
+        </div>
       </div>
     </section>
 
-    <!-- SOBRE -->
-    <section class="about" id="sobre" aria-labelledby="about-title">
+    <!-- PRÉ-ORDER: PRODUTO ÚNICO EM DESTAQUE -->
+    <section class="preorder-section" id="pre-order" aria-labelledby="preorder-title">
       <div class="container">
-        <div class="about-grid">
-          <div class="about-text">
-            <span class="section-eyebrow">Nossa missão</span>
-            <h2 class="section-title" id="about-title">
-              Feito com cuidado,<br />entregue com amor
-            </h2>
-            <p class="about-desc">
-              A Kelo3D nasceu da paixão por transformar ideias em objetos reais. Cada peça é produzida com atenção aos
-              detalhes, usando PLA de alta qualidade e impressoras de precisão.
-            </p>
-            <ul class="about-features" role="list">
-              <li class="feature-item">
-                <span class="feature-icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></span>
-                <div>
-                  <strong>Pronta entrega</strong>
-                  <p>Estoque disponível. Seu pedido é separado e enviado logo após a confirmação do pagamento.</p>
-                </div>
-              </li>
-              <li class="feature-item">
-                <span class="feature-icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></span>
-                <div>
-                  <strong>PLA de alta qualidade</strong>
-                  <p>Utilizamos exclusivamente PLA premium, garantindo leveza, resistência e acabamento impecável em
-                    cada peça.</p>
-                </div>
-              </li>
-              <li class="feature-item">
-                <span class="feature-icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></span>
-                <div>
-                  <strong>Envio para todo o Brasil</strong>
-                  <p>Embalamos com cuidado e enviamos em até 2 dias úteis. Você acompanha o rastreamento em tempo real.
-                  </p>
-                </div>
-              </li>
-            </ul>
-          </div>
-          <div class="about-visual">
-            <div class="about-img-stack">
-              <img src="assets/images/product_box_n0-bg.png"
-                alt="Caixinha de presente impressa em 3D com padrão geométrico" class="about-img about-img--main"
-                width="420" height="420" loading="lazy" />
-              <div class="about-card-float">
-                <span class="float-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg></span>
-                <div>
-                  <strong>Resolução 0.1mm</strong>
-                  <small>Acabamento impecável</small>
-                </div>
-              </div>
-            </div>
-          </div>
+        <div class="preorder-spotlight" id="preorder-spotlight" role="region"
+          aria-label="Produto exclusivo em desenvolvimento para Pré-Order">
+          <!-- Renderizado via assets/js/produtos.js -->
         </div>
       </div>
     </section>
 
-    <!-- CATALOGO -->
-    <section class="catalog" id="catalogo" aria-labelledby="catalog-title">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-eyebrow">Portfólio</span>
-          <h2 class="section-title" id="catalog-title">Nossos Produtos</h2>
-          <p class="section-subtitle">Cada peça é produzida com atenção aos detalhes. Peça a sua pelo Instagram.</p>
-        </div>
-
-        <div class="product-grid" id="product-grid" role="region" aria-label="Grade de produtos">
-
-          <article class="product-card product-card--featured" data-category="arte" id="product-jesus"
-            data-product="Miniatura de Jesus Cristo">
-            <div class="product-img-wrap">
-              <img src="assets/images/product_jesus_sittino-bg.png"
-                alt="Miniatura de Jesus Cristo impressa em 3D, PLA branco premium, braços abertos" class="product-img"
-                width="600" height="600" loading="lazy" />
-              <div class="product-overlay">
-                <button class="overlay-btn" aria-label="Pedir Miniatura de Jesus Cristo pelo Instagram">Pedir pelo
-                  Instagram</button>
-              </div>
-              <span class="product-badge">Miniatura</span>
-            </div>
-            <div class="product-info">
-              <span class="product-cat">Decoração · Miniatura</span>
-              <h3 class="product-name">Miniatura de Jesus Cristo</h3>
-              <p class="product-desc">Escultura impressa em 3D com detalhamento fiel e acabamento refinado. Perfeita para
-                decoração de ambientes, presente religioso ou lembrança especial para quem você ama.</p>
-              <div class="product-footer">
-                <span class="product-material">Material: PLA premium Branco</span>
-                <a href="#" class="product-link buy-btn" data-product="Miniatura de Jesus Cristo"
-                  aria-label="Pedir Miniatura de Jesus Cristo">Pedir agora →</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="product-card product-card--featured" data-category="presente" id="product-giftbox"
-            data-product="Caixinha de Presente">
-            <div class="product-img-wrap">
-              <img src="assets/images/product_box_n0-bg.png"
-                alt="Caixinha de presente impressa em 3D com padrão geométrico em diamante, PLA branco"
-                class="product-img" width="600" height="600" loading="lazy" />
-              <div class="product-overlay">
-                <button class="overlay-btn" aria-label="Pedir Caixinha de Presente pelo Instagram">Pedir pelo
-                  Instagram</button>
-              </div>
-              <span class="product-badge product-badge--new">Presente</span>
-            </div>
-            <div class="product-info">
-              <span class="product-cat">Presente · Personalização</span>
-              <h3 class="product-name">Caixinha de Presente</h3>
-              <p class="product-desc">Caixinha com tampa encaixável e padrão geométrico exclusivo. Ideal para presentear
-                em aniversários, datas comemorativas ou como embalagem especial para um mimo.</p>
-              <div class="product-footer">
-                <span class="product-material">Material: PLA Branco</span>
-                <a href="#" class="product-link buy-btn" data-product="Caixinha de Presente"
-                  aria-label="Pedir Caixinha de Presente">Pedir agora →</a>
-              </div>
-            </div>
-          </article>
-
-        </div>
-
-        <!-- CTA dentro do catálogo -->
-        <div class="catalog-cta">
-          <a href="produtos.html" class="btn btn-primary" id="catalog-all-btn">
-            Ver vitrine completa e Pré-Order
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
-              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <line x1="5" y1="12" x2="19" y2="12" />
-              <polyline points="12 5 19 12 12 19" />
-            </svg>
-          </a>
-          <p class="catalog-cta-sub">Tem alguma dúvida? <a href="https://www.instagram.com/kelo.3d" target="_blank" rel="noopener noreferrer"
-              class="catalog-cta-link">Fale comigo no Instagram</a></p>
-        </div>
-
+    <!-- CANAIS OFICIAIS (SHOPEE & MERCADO LIVRE · LAYOUT EDITORIAL) -->
+    <section class="shopee-section" id="shopee" data-platform="shopee" aria-labelledby="shopee-title">
+      <div class="shopee-watermark" id="store-watermark" aria-hidden="true"></div>
+      <div class="container" id="store-channels">
+        <!-- Renderizado via assets/js/produtos.js -->
       </div>
     </section>
 
@@ -275,16 +308,16 @@
             <div class="step-number" aria-hidden="true">01</div>
             <div class="step-content">
               <h3>Escolha seu produto</h3>
-              <p>Veja os produtos no catálogo e escolha o que mais combina com você ou com quem vai presentear.</p>
+              <p>Explore os produtos acima, filtre por categoria e clique na peça para ver fotos, medidas e detalhes.</p>
             </div>
             <div class="step-connector" aria-hidden="true"></div>
           </li>
           <li class="process-step" id="step-2">
             <div class="step-number" aria-hidden="true">02</div>
             <div class="step-content">
-              <h3>Me chame no Instagram</h3>
-              <p>Manda uma mensagem direta para <strong>@kelo.3d</strong>. Confirmo a disponibilidade e envio os dados
-                de pagamento rapidinho.</p>
+              <h3>Compre pelo seu canal preferido</h3>
+              <p>Finalize direto na <strong>Shopee</strong>, no <strong>Mercado Livre</strong> ou nos chame no Direct
+                em <strong>@kelo.3d</strong> para pedidos personalizados.</p>
             </div>
             <div class="step-connector" aria-hidden="true"></div>
           </li>
@@ -292,11 +325,85 @@
             <div class="step-number" aria-hidden="true">03</div>
             <div class="step-content">
               <h3>Receba em casa</h3>
-              <p>Aceito PIX e cartão. Após confirmação, sua peça é embalada com cuidado e enviada em até 2 dias úteis
+              <p>Aceitamos PIX e cartão. Sua peça é embalada com cuidado e enviada em até 2 dias úteis com rastreio
                 para todo o Brasil.</p>
             </div>
           </li>
         </ol>
+      </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section class="about" id="sobre" aria-labelledby="about-title">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-text">
+            <span class="section-eyebrow">Nossa missão</span>
+            <h2 class="section-title" id="about-title">
+              Feito com cuidado,<br />entregue com amor
+            </h2>
+            <p class="about-desc">
+              A Kelo3D nasceu da paixão por transformar ideias em objetos reais. Cada peça é produzida com atenção aos
+              detalhes, usando filamentos PLA e PETG de alta qualidade em impressoras de precisão.
+            </p>
+            <ul class="about-features" role="list">
+              <li class="feature-item">
+                <span class="feature-icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                    <polyline points="22 4 12 14.01 9 11.01" />
+                  </svg></span>
+                <div>
+                  <strong>Pronta entrega</strong>
+                  <p>Estoque disponível. Seu pedido é separado e enviado logo após a confirmação do pagamento.</p>
+                </div>
+              </li>
+              <li class="feature-item">
+                <span class="feature-icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                    <polyline points="22 4 12 14.01 9 11.01" />
+                  </svg></span>
+                <div>
+                  <strong>Filamentos de alta qualidade</strong>
+                  <p>Utilizamos PLA e PETG selecionados, garantindo leveza, resistência e acabamento limpo em cada
+                    peça.</p>
+                </div>
+              </li>
+              <li class="feature-item">
+                <span class="feature-icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                    <polyline points="22 4 12 14.01 9 11.01" />
+                  </svg></span>
+                <div>
+                  <strong>Envio para todo o Brasil</strong>
+                  <p>Embalamos com cuidado e enviamos em até 2 dias úteis. Você acompanha o rastreamento em tempo real.
+                  </p>
+                </div>
+              </li>
+            </ul>
+          </div>
+          <div class="about-visual">
+            <div class="about-img-stack">
+              <img src="assets/images/product_box_n0-bg.png"
+                alt="Peça impressa em 3D com padrão geométrico pela Kelo3D" class="about-img about-img--main"
+                width="420" height="420" loading="lazy" />
+              <div class="about-card-float">
+                <span class="float-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                    <polygon points="12 2 2 7 12 12 22 7 12 2" />
+                    <polyline points="2 17 12 22 22 17" />
+                    <polyline points="2 12 12 17 22 12" />
+                  </svg></span>
+                <div>
+                  <strong>Impressão de precisão</strong>
+                  <small>Acabamento impecável</small>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -311,7 +418,7 @@
 
           <div class="cta-actions">
             <a href="https://shopee.com.br/shop/652432318" target="_blank" rel="noopener noreferrer"
-              class="btn btn-shopee-outline btn-large cta-channel-btn" id="cta-shopee-btn">
+              class="btn btn-shopee-outline btn-large cta-channel-btn js-shopee-link" id="cta-shopee-btn">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
                 <path class="shopee-icon-fill"
                   d="M19.5 7h-2.6A4.9 4.9 0 0 0 12 2.5 4.9 4.9 0 0 0 7.1 7H4.5a1 1 0 0 0-1 .92l-1 12.5A2.5 2.5 0 0 0 5 23h14a2.5 2.5 0 0 0 2.5-2.58l-1-12.5a1 1 0 0 0-1-.92ZM12 4.3A3.1 3.1 0 0 1 15.1 7H8.9A3.1 3.1 0 0 1 12 4.3Zm.18 14.95c-1.82 0-3.16-.73-3.78-1.45a.7.7 0 0 1 .06-.99.72.72 0 0 1 .99.06c.45.5 1.43 1.03 2.74 1.03 1.45 0 2.25-.66 2.25-1.56 0-.84-.62-1.26-2.28-1.66-2.06-.5-3.4-1.2-3.4-2.85 0-1.6 1.33-2.75 3.31-2.75 1.48 0 2.58.47 3.24 1.07a.7.7 0 0 1 .05.99.71.71 0 0 1-1 .04c-.47-.42-1.25-.75-2.29-.75-1.19 0-1.91.57-1.91 1.35 0 .78.64 1.15 2.24 1.54 2.13.52 3.44 1.24 3.44 2.98 0 1.72-1.43 2.95-3.66 2.95Z" />
@@ -348,11 +455,20 @@
           </p>
 
           <div class="cta-trust">
-            <span class="trust-item"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Resposta rápida</span>
+            <span class="trust-item"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12" />
+              </svg> Resposta rápida</span>
             <span class="trust-sep" aria-hidden="true">·</span>
-            <span class="trust-item"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> PIX e cartão</span>
+            <span class="trust-item"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12" />
+              </svg> PIX e cartão</span>
             <span class="trust-sep" aria-hidden="true">·</span>
-            <span class="trust-item"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Envio rastreado</span>
+            <span class="trust-item"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12" />
+              </svg> Envio rastreado</span>
           </div>
         </div>
       </div>
@@ -365,17 +481,26 @@
     <div class="container">
       <div class="footer-grid">
         <div class="footer-brand">
-          <a href="#" class="nav-logo footer-logo" aria-label="Kelo3D — Início">
+          <a href="#produtos" class="nav-logo footer-logo" aria-label="Kelo3D — Início">
             <span class="logo-mark">K</span>
             <span class="logo-text">elo<strong>3D</strong></span>
           </a>
           <p class="footer-tagline">Impressão 3D,<br />Produtos premium.</p>
-          <div class="footer-socials" aria-label="Redes sociais e loja">
-            <a href="https://shopee.com.br/shop/652432318" target="_blank" rel="noopener noreferrer" class="social-link"
-              aria-label="Loja da Kelo3D na Shopee">
+          <div class="footer-socials" aria-label="Redes sociais e lojas">
+            <a href="https://shopee.com.br/shop/652432318" target="_blank" rel="noopener noreferrer"
+              class="social-link js-shopee-link" aria-label="Loja Kelo3D na Shopee">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
                 <path fill="currentColor"
                   d="M19.5 7h-2.6A4.9 4.9 0 0 0 12 2.5 4.9 4.9 0 0 0 7.1 7H4.5a1 1 0 0 0-1 .92l-1 12.5A2.5 2.5 0 0 0 5 23h14a2.5 2.5 0 0 0 2.5-2.58l-1-12.5a1 1 0 0 0-1-.92ZM12 4.3A3.1 3.1 0 0 1 15.1 7H8.9A3.1 3.1 0 0 1 12 4.3Zm.18 14.95c-1.82 0-3.16-.73-3.78-1.45a.7.7 0 0 1 .06-.99.72.72 0 0 1 .99.06c.45.5 1.43 1.03 2.74 1.03 1.45 0 2.25-.66 2.25-1.56 0-.84-.62-1.26-2.28-1.66-2.06-.5-3.4-1.2-3.4-2.85 0-1.6 1.33-2.75 3.31-2.75 1.48 0 2.58.47 3.24 1.07a.7.7 0 0 1 .05.99.71.71 0 0 1-1 .04c-.47-.42-1.25-.75-2.29-.75-1.19 0-1.91.57-1.91 1.35 0 .78.64 1.15 2.24 1.54 2.13.52 3.44 1.24 3.44 2.98 0 1.72-1.43 2.95-3.66 2.95Z" />
+              </svg>
+            </a>
+            <a href="https://www.mercadolivre.com.br/" target="_blank" rel="noopener noreferrer"
+              class="social-link js-ml-link" aria-label="Loja Kelo3D no Mercado Livre">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <ellipse cx="12" cy="12" rx="10" ry="7.2" />
+                <path d="M5.5 12.2l3.1-2.5a2 2 0 0 1 2.5 0l.9.75.9-.75a2 2 0 0 1 2.5 0l3.1 2.5" />
+                <path d="M8.5 12.8l2.2 1.8a1.4 1.4 0 0 0 1.8 0l3-2.4" />
               </svg>
             </a>
             <a href="https://www.instagram.com/kelo.3d" target="_blank" rel="noopener noreferrer" class="social-link"
@@ -401,9 +526,12 @@
           <div class="footer-col">
             <h4 class="footer-heading">Produtos</h4>
             <ul role="list">
-              <li><a href="produtos.html">Vitrine completa</a></li>
-              <li><a href="produtos.html#pre-order">Lançamentos Pré-Order</a></li>
-              <li><a href="https://shopee.com.br/shop/652432318" target="_blank" rel="noopener noreferrer">Loja Oficial Shopee</a></li>
+              <li><a href="#produtos">Todos os produtos</a></li>
+              <li><a href="#pre-order">Próximo lançamento (Pré-Order)</a></li>
+              <li><a href="https://shopee.com.br/shop/652432318" target="_blank" rel="noopener noreferrer"
+                  class="js-shopee-link">Loja Oficial Shopee</a></li>
+              <li><a href="https://www.mercadolivre.com.br/" target="_blank" rel="noopener noreferrer"
+                  class="js-ml-link">Loja Mercado Livre</a></li>
             </ul>
           </div>
           <div class="footer-col">
@@ -428,10 +556,30 @@
 
       <div class="footer-bottom">
         <p>&copy; <span id="footer-year">2026</span> Kelo3D. Todos os direitos reservados.</p>
-        <p class="footer-credit">Feito com <span class="footer-heart" aria-label="amor"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></span> e tecnologia 3D</p>
+        <p class="footer-credit">Feito com <span class="footer-heart" aria-label="amor"><svg width="12" height="12"
+              viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1" stroke-linecap="round"
+              stroke-linejoin="round" aria-hidden="true">
+              <path
+                d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+            </svg></span> e tecnologia 3D</p>
       </div>
     </div>
   </footer>
+
+  <!-- QUICK VIEW MODAL -->
+  <div class="modal-backdrop" id="product-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Fechar detalhes">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </button>
+      <div class="modal-media" id="modal-media"></div>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
 
   <!-- Back to top button -->
   <button class="back-to-top" id="back-to-top" aria-label="Voltar ao topo" hidden>
@@ -448,17 +596,17 @@
 
   <aside class="cookie-banner" id="cookie-banner" role="dialog" aria-modal="true" aria-labelledby="cookie-title"
     aria-describedby="cookie-desc" hidden>
-
     <div class="cookie-header">
-      <span class="cookie-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></span>
+      <span class="cookie-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+          stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+        </svg></span>
       <h2 class="cookie-title" id="cookie-title">Sua privacidade importa</h2>
     </div>
-
     <p class="cookie-desc" id="cookie-desc">
       Utilizamos cookies para melhorar sua experiência, em conformidade com a <strong>LGPD (Lei nº
         13.709/2018)</strong>. Você pode aceitar todos os cookies ou gerenciar suas preferências.
     </p>
-
     <div class="cookie-categories" id="cookie-categories" hidden>
       <div class="cookie-cat">
         <div class="cookie-cat-info">
@@ -481,7 +629,6 @@
         </label>
       </div>
     </div>
-
     <div class="cookie-actions">
       <button class="cookie-btn cookie-btn--ghost" id="cookie-manage-btn" type="button">
         Gerenciar preferências
@@ -495,7 +642,6 @@
         </button>
       </div>
     </div>
-
     <p class="cookie-legal">
       Ao continuar navegando, você concorda com nossa
       <a href="#" class="cookie-link">Política de Privacidade</a>.
@@ -504,6 +650,8 @@
 
   <script src="assets/js/cookie-consent.js"></script>
   <script src="assets/js/main.js"></script>
+  <script src="assets/js/product-images.js"></script>
+  <script src="assets/js/produtos.js"></script>
 </body>
 
 </html>

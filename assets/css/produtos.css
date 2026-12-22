@@ -729,13 +729,14 @@
 }
 
 .sort-wrap {
+  position: relative;
   display: inline-flex;
   align-items: center;
   gap: 0.45rem;
   padding: 0.25rem 0;
 }
 
-.sort-wrap label {
+.sort-label-prefix {
   display: inline-flex;
   align-items: center;
   gap: 0.35rem;
@@ -745,23 +746,97 @@
   white-space: nowrap;
 }
 
-.sort-select {
-  font-family: inherit;
+.sort-trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.38rem;
+  padding: 0.28rem 0.45rem;
+  border-radius: var(--radius-sm);
   font-size: 0.85rem;
   font-weight: 600;
   color: var(--clr-text);
   background: transparent;
-  border: none;
-  border-bottom: 1px solid transparent;
-  outline: none;
-  cursor: pointer;
-  padding: 0.15rem 0.2rem;
-  transition: border-color var(--transition-fast);
+  transition: background-color var(--transition-fast), color var(--transition-fast);
 }
 
-.sort-select:hover,
-.sort-select:focus {
-  border-bottom-color: var(--clr-accent-2);
+.sort-trigger:hover,
+.sort-trigger[aria-expanded="true"] {
+  background: var(--clr-surface);
+}
+
+.sort-chevron {
+  color: var(--clr-text-muted);
+  transition: transform 0.22s var(--ease);
+}
+
+.sort-trigger[aria-expanded="true"] .sort-chevron {
+  transform: rotate(180deg);
+}
+
+.sort-menu {
+  position: absolute;
+  top: calc(100% + 6px);
+  right: 0;
+  min-width: 196px;
+  padding: 0.38rem;
+  background: var(--clr-surface);
+  border: 1px solid var(--clr-border);
+  border-radius: var(--radius-md);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.09);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  z-index: 90;
+  opacity: 0;
+  transform: translateY(-6px);
+  transition: opacity 0.16s ease, transform 0.2s var(--ease);
+}
+
+.sort-menu.open {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.sort-menu[hidden] {
+  display: none;
+}
+
+.sort-option {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.54rem 0.72rem;
+  border-radius: 8px;
+  font-size: 0.84rem;
+  font-weight: 500;
+  color: var(--clr-text-muted);
+  text-align: left;
+  transition: background-color var(--transition-fast), color var(--transition-fast);
+}
+
+.sort-option:hover {
+  background: var(--clr-bg);
+  color: var(--clr-text);
+}
+
+.sort-option.active {
+  color: var(--clr-text);
+  font-weight: 700;
+  background: rgba(200, 216, 26, 0.10);
+}
+
+.sort-check {
+  color: var(--clr-accent-2);
+  opacity: 0;
+  transform: scale(0.8);
+  transition: opacity 0.15s ease, transform 0.2s var(--ease);
+}
+
+.sort-option.active .sort-check {
+  opacity: 1;
+  transform: scale(1);
 }
 
 /* Segmentos agrupados (sem chips sólidos) */
@@ -1809,7 +1884,7 @@
 
 @media (max-width: 768px) {
   .store-catalog.store-catalog--top {
-    padding-top: 7rem;
+    padding-top: 5.5rem;
   }
 
   .nav-actions {
@@ -1820,26 +1895,73 @@
     grid-template-columns: 1fr;
   }
 
+  .catalog-toolbar {
+    gap: 0.65rem;
+    margin-bottom: var(--space-md);
+  }
+
   .toolbar-top {
     flex-direction: column;
     align-items: stretch;
+    gap: 0.75rem;
+    padding-bottom: 0.65rem;
   }
 
   .search-box {
+    flex: 0 0 auto;
+    width: 100%;
     max-width: none;
+  }
+
+  .search-input {
+    padding: 0.55rem 2rem 0.55rem 1.75rem;
+    border-bottom: 1px solid var(--clr-border);
   }
 
   .toolbar-controls {
     justify-content: space-between;
+    gap: 0.5rem;
   }
 
-  .filter-group-divider,
   .toolbar-sep {
     display: none;
   }
 
+  .filter-segments {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+
+  .filter-segments::-webkit-scrollbar {
+    display: none;
+  }
+
   .filter-group-row {
-    gap: 0.75rem;
+    flex-wrap: nowrap;
+    width: max-content;
+    gap: 0.85rem;
+  }
+
+  .filter-group {
+    flex-wrap: nowrap;
+    gap: 0.15rem;
+  }
+
+  .filter-group-label {
+    display: none;
+  }
+
+  .filter-group-divider {
+    display: block;
+    height: 14px;
+    flex-shrink: 0;
+  }
+
+  .filter-btn {
+    white-space: nowrap;
+    padding: 0.45rem 0.55rem 0.65rem;
+    font-size: 0.84rem;
   }
 
   .modal-backdrop {

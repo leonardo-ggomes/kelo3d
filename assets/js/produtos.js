@@ -293,7 +293,7 @@
     const isPreorder = product.status === 'preorder';
     const text = isPreorder
       ? `Olá, Kelo3D! Gostaria de reservar o lançamento em Pré-Order "${product.name}" (${formatPrice(product.price)}).`
-      : `Olá, Kelo3D! Vi o produto "${product.name}" (${formatPrice(product.price)}) na vitrine e gostaria de fazer um pedido.`;
+      : `Olá, Kelo3D! Vi o produto "${product.name}" (${formatPrice(product.price)}) no site e gostaria de fazer um pedido.`;
     window.open(
       `https://ig.me/m/${KELO_IG_HANDLE}?text=${encodeURIComponent(text)}`,
       '_blank',
@@ -949,11 +949,71 @@
     if (e.key === 'Escape') closeModal();
   });
 
-  /* ── Eventos de Busca, Ordenação e Reset ────────────────── */
+  /* ── Eventos de Busca, Ordenação Custom e Reset ─────────── */
   const searchInput = $('#product-search');
   const searchClear = $('#search-clear');
-  const sortSelect = $('#product-sort');
-  const resetBtn = $('#reset-filters-btn');
+  const resetBtn    = $('#reset-filters-btn');
+
+  const sortDropdown = $('#sort-dropdown');
+  const sortBtn      = $('#sort-dropdown-btn');
+  const sortMenu     = $('#sort-dropdown-menu');
+  const sortLabel    = $('#sort-current-label');
+  const sortOptions  = $$('.sort-option', sortDropdown || document);
+
+  function closeSortMenu() {
+    if (!sortMenu || sortMenu.hidden) return;
+    sortMenu.classList.remove('open');
+    sortBtn?.setAttribute('aria-expanded', 'false');
+    setTimeout(() => {
+      if (sortBtn?.getAttribute('aria-expanded') === 'false') {
+        sortMenu.hidden = true;
+      }
+    }, 160);
+  }
+
+  function openSortMenu() {
+    if (!sortMenu) return;
+    sortMenu.hidden = false;
+    sortBtn?.setAttribute('aria-expanded', 'true');
+    requestAnimationFrame(() => sortMenu.classList.add('open'));
+  }
+
+  function setSortValue(value) {
+    state.sort = value;
+    sortOptions.forEach(opt => {
+      const isSelected = opt.dataset.value === value;
+      opt.classList.toggle('active', isSelected);
+      opt.setAttribute('aria-selected', String(isSelected));
+      if (isSelected && sortLabel) {
+        sortLabel.textContent = opt.querySelector('span')?.textContent || 'Destaques';
+      }
+    });
+  }
+
+  sortBtn?.addEventListener('click', e => {
+    e.stopPropagation();
+    const isOpen = sortBtn.getAttribute('aria-expanded') === 'true';
+    if (isOpen) closeSortMenu();
+    else openSortMenu();
+  });
+
+  sortOptions.forEach(opt => {
+    opt.addEventListener('click', () => {
+      setSortValue(opt.dataset.value);
+      renderStoreGrid();
+      closeSortMenu();
+    });
+  });
+
+  document.addEventListener('click', e => {
+    if (sortMenu && !sortMenu.hidden && !sortDropdown?.contains(e.target)) {
+      closeSortMenu();
+    }
+  });
+
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape') closeSortMenu();
+  });
 
   searchInput?.addEventListener('input', e => {
     state.search = e.target.value;
@@ -971,18 +1031,12 @@
     renderStoreGrid();
   });
 
-  sortSelect?.addEventListener('change', e => {
-    state.sort = e.target.value;
-    renderStoreGrid();
-  });
-
   resetBtn?.addEventListener('click', () => {
     state.category = 'all';
     state.search = '';
-    state.sort = 'featured';
+    setSortValue('featured');
     if (searchInput) searchInput.value = '';
     if (searchClear) searchClear.hidden = true;
-    if (sortSelect) sortSelect.value = 'featured';
     renderCategoryFilters();
     renderStoreGrid();
   });
