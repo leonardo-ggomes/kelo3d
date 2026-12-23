@@ -128,8 +128,8 @@
       featuredOrder: 2,
       releaseOrder: 7,
       description: 'Tentáculos articulados que se movem e enrolam. Divertido na mesa e na mão.',
-      marketplace: 'shopee',
-      marketplaceUrl: KELO_SHOPEE_URL,
+      marketplace: 'mercadolivre',
+      marketplaceUrl: 'https://www.mercadolivre.com.br/chaveiro-polvo-articulado-modelo-decorativo/up/MLBU6498545156?pdp_filters=item_id:MLB8226265810',
     },
     {
       id: 'mini-jesus',
@@ -182,8 +182,8 @@
       featuredOrder: 5,
       releaseOrder: 3,
       description: 'Chaveiro articulado em estilo chibi com detalhes do capacete e armadura bem definidos.',
-      marketplace: 'shopee',
-      marketplaceUrl: KELO_SHOPEE_URL,
+      marketplace: 'mercadolivre',
+      marketplaceUrl: 'https://produto.mercadolivre.com.br/MLB-8226369560-chaveiro-stormtrooper-articulado-branco-_JM',
     },
     {
       id: 'porta-palhetas',
